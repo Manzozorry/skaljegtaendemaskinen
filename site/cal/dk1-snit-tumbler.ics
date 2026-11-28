@@ -11,11 +11,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
 UID:2026-11-27-dk1-snit-tumbler-da@skaljegtaendemaskinen
-DTSTAMP:20261128T185817Z
+DTSTAMP:20261128T190931Z
 DTSTART:20261128T101500Z
 DTEND:20261128T124500Z
 SUMMARY:Start tørretumbleren
-DESCRIPTION:Billigste 2.5 timer: 11:15–13:45.\nDet sparer 2\,67 kr. i for
+DESCRIPTION:Billigste 2.5 timer: 11:15–13:45.\nDet sparer 2\,55 kr. i for
  hold til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til 
  at gå i gang kl. 11:15.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
   elselskabets tillæg).
@@ -24,11 +24,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-dk1-snit-tumbler-da@skaljegtaendemaskinen
-DTSTAMP:20261128T185817Z
+DTSTAMP:20261128T190931Z
 DTSTART:20261129T033000Z
 DTEND:20261129T060000Z
 SUMMARY:Start tørretumbleren
-DESCRIPTION:Billigste 2.5 timer: 04:30–07:00.\nDet sparer 1\,59 kr. i for
+DESCRIPTION:Billigste 2.5 timer: 04:30–07:00.\nDet sparer 1\,44 kr. i for
  hold til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til 
  at gå i gang kl. 04:30.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
   elselskabets tillæg).

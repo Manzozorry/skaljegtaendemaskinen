@@ -50,10 +50,10 @@
    "elbil": "2026-11-28"
   },
   "konstant": {
-   "opvasker": "2026-11-27",
-   "vask": "2026-11-27",
-   "tumbler": "2026-11-27",
-   "elbil": "2026-11-27"
+   "opvasker": "2026-11-28",
+   "vask": "2026-11-28",
+   "tumbler": "2026-11-28",
+   "elbil": "2026-11-28"
   },
   "dinel": {
    "opvasker": "2026-11-02",
@@ -74,10 +74,10 @@
    "elbil": "2026-11-28"
   },
   "rah": {
-   "opvasker": "2026-11-27",
-   "vask": "2026-11-27",
-   "tumbler": "2026-11-27",
-   "elbil": "2026-11-27"
+   "opvasker": "2026-11-28",
+   "vask": "2026-11-28",
+   "tumbler": "2026-11-28",
+   "elbil": "2026-11-28"
   },
   "nord-energi": {
    "opvasker": "2026-11-02",
@@ -95,10 +95,10 @@
    "opvasker": "2026-10-22"
   },
   "ravdex": {
-   "opvasker": "2026-11-27",
-   "vask": "2026-11-27",
-   "tumbler": "2026-11-27",
-   "elbil": "2026-11-27"
+   "opvasker": "2026-11-28",
+   "vask": "2026-11-28",
+   "tumbler": "2026-11-28",
+   "elbil": "2026-11-28"
   },
   "elvaerk": {
    "opvasker": "2026-11-02",
@@ -137,10 +137,10 @@
    "elbil": "2026-11-28"
   },
   "tarm": {
-   "opvasker": "2026-11-27",
-   "vask": "2026-11-27",
-   "tumbler": "2026-11-27",
-   "elbil": "2026-11-27"
+   "opvasker": "2026-11-28",
+   "vask": "2026-11-28",
+   "tumbler": "2026-11-28",
+   "elbil": "2026-11-28"
   },
   "l-net": {
    "opvasker": "2026-11-22",
@@ -223,10 +223,10 @@
    "elbil": 360.4721
   },
   "konstant": {
-   "opvasker": 34.6897,
-   "vask": 33.4187,
-   "tumbler": 64.5181,
-   "elbil": 689.1095
+   "opvasker": 35.3492,
+   "vask": 34.0766,
+   "tumbler": 65.7648,
+   "elbil": 701.9941
   },
   "dinel": {
    "opvasker": 11.4573,
@@ -247,10 +247,10 @@
    "elbil": 458.4432
   },
   "rah": {
-   "opvasker": 38.3307,
-   "vask": 37.2404,
-   "tumbler": 71.4376,
-   "elbil": 759.3961
+   "opvasker": 39.0834,
+   "vask": 37.9945,
+   "tumbler": 72.859,
+   "elbil": 774.2207
   },
   "nord-energi": {
    "opvasker": 12.362,
@@ -268,10 +268,10 @@
    "opvasker": 1.43
   },
   "ravdex": {
-   "opvasker": 43.5911,
-   "vask": 42.7819,
-   "tumbler": 81.4477,
-   "elbil": 864.0461
+   "opvasker": 44.4776,
+   "vask": 43.6774,
+   "tumbler": 83.12,
+   "elbil": 881.6946
   },
   "elvaerk": {
    "opvasker": 14.7818,
@@ -310,10 +310,10 @@
    "elbil": 564.4573
   },
   "tarm": {
-   "opvasker": 38.6849,
-   "vask": 37.6131,
-   "tumbler": 72.1111,
-   "elbil": 766.3422
+   "opvasker": 39.4466,
+   "vask": 38.3767,
+   "tumbler": 73.5494,
+   "elbil": 781.3543
   },
   "l-net": {
    "opvasker": 16.6322,
