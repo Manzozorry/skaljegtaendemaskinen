@@ -10,14 +10,14 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-11-30-dk2-snit-vask-da@skaljegtaendemaskinen
-DTSTAMP:20261201T002355Z
-DTSTART:20261201T031500Z
-DTEND:20261201T051500Z
+UID:2026-12-01-dk2-snit-vask-da@skaljegtaendemaskinen
+DTSTAMP:20261202T090225Z
+DTSTART:20261202T023000Z
+DTEND:20261202T043000Z
 SUMMARY:Start vaskemaskinen
-DESCRIPTION:Billigste 2 timer: 04:15–06:15.\nDet sparer 0\,98 kr. i forho
+DESCRIPTION:Billigste 2 timer: 03:30–05:30.\nDet sparer 0\,58 kr. i forho
  ld til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til at
-  gå i gang kl. 04:15.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
+  gå i gang kl. 03:30.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
  lselskabets tillæg).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
