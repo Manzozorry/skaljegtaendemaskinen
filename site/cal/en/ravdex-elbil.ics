@@ -10,25 +10,25 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-12-04-ravdex-elbil-en@skaljegtaendemaskinen
-DTSTAMP:20261205T193311Z
-DTSTART:20261204T230000Z
-DTEND:20261205T050000Z
+UID:2026-12-05-ravdex-elbil-en@skaljegtaendemaskinen
+DTSTAMP:20261206T191717Z
+DTSTART:20261205T230000Z
+DTEND:20261206T050000Z
 SUMMARY:Charge the car
-DESCRIPTION:Cheapest 6 hours: 00:00–06:00.\nSaves 47.26 kr compared to st
+DESCRIPTION:Cheapest 6 hours: 00:00–06:00.\nSaves 26.09 kr compared to st
  arting at 7 pm.\nSet charging to start at 00:00 in the car app.\nPrices in
  clude grid tariff\, taxes and VAT (excluding your supplier’s markup).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-05-ravdex-elbil-en@skaljegtaendemaskinen
-DTSTAMP:20261205T193311Z
-DTSTART:20261205T230000Z
-DTEND:20261206T050000Z
+UID:2026-12-06-ravdex-elbil-en@skaljegtaendemaskinen
+DTSTAMP:20261206T191717Z
+DTSTART:20261206T233000Z
+DTEND:20261207T053000Z
 SUMMARY:Charge the car
-DESCRIPTION:Cheapest 6 hours: 00:00–06:00.\nSaves 26.09 kr compared to st
- arting at 7 pm.\nSet charging to start at 00:00 in the car app.\nPrices in
+DESCRIPTION:Cheapest 6 hours: 00:30–06:30.\nSaves 23.78 kr compared to st
+ arting at 7 pm.\nSet charging to start at 00:30 in the car app.\nPrices in
  clude grid tariff\, taxes and VAT (excluding your supplier’s markup).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
