@@ -10,25 +10,13 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-12-02-midtfyns-elbil-da@skaljegtaendemaskinen
-DTSTAMP:20261203T135404Z
-DTSTART:20261202T231500Z
-DTEND:20261203T051500Z
+UID:2026-12-07-midtfyns-elbil-da@skaljegtaendemaskinen
+DTSTAMP:20261208T003219Z
+DTSTART:20261207T223000Z
+DTEND:20261208T043000Z
 SUMMARY:Sæt elbilen til at lade
-DESCRIPTION:Billigste 6 timer: 00:15–06:15.\nDet sparer 18\,53 kr. i forh
- old til at starte kl. 19.\nSæt ladestart til 00:15 i bilens app.\nPriser 
- inkl. nettarif\, afgifter og moms (ekskl. elselskabets tillæg).
-URL:https://www.skaljegtaendemaskinen.fun/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-midtfyns-elbil-da@skaljegtaendemaskinen
-DTSTAMP:20261203T135404Z
-DTSTART:20261203T231500Z
-DTEND:20261204T051500Z
-SUMMARY:Sæt elbilen til at lade
-DESCRIPTION:Billigste 6 timer: 00:15–06:15.\nDet sparer 55\,06 kr. i forh
- old til at starte kl. 19.\nSæt ladestart til 00:15 i bilens app.\nPriser 
+DESCRIPTION:Billigste 6 timer: 23:30–05:30.\nDet sparer 18\,75 kr. i forh
+ old til at starte kl. 19.\nSæt ladestart til 23:30 i bilens app.\nPriser 
  inkl. nettarif\, afgifter og moms (ekskl. elselskabets tillæg).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
