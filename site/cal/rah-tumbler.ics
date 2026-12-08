@@ -11,13 +11,26 @@ REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
 UID:2026-12-07-rah-tumbler-da@skaljegtaendemaskinen
-DTSTAMP:20261208T004906Z
+DTSTAMP:20261208T222516Z
 DTSTART:20261207T230000Z
 DTEND:20261208T013000Z
 SUMMARY:Start tørretumbleren
 DESCRIPTION:Billigste 2.5 timer: 00:00–02:30.\nDet sparer 1\,92 kr. i for
  hold til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til 
  at gå i gang kl. 00:00.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
+  elselskabets tillæg).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-08-rah-tumbler-da@skaljegtaendemaskinen
+DTSTAMP:20261208T222516Z
+DTSTART:20261209T021500Z
+DTEND:20261209T044500Z
+SUMMARY:Start tørretumbleren
+DESCRIPTION:Billigste 2.5 timer: 03:15–05:45.\nDet sparer 2\,94 kr. i for
+ hold til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til 
+ at gå i gang kl. 03:15.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
   elselskabets tillæg).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT

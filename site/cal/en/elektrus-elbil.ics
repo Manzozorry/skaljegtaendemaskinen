@@ -11,12 +11,24 @@ REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
 UID:2026-12-07-elektrus-elbil-en@skaljegtaendemaskinen
-DTSTAMP:20261208T004906Z
+DTSTAMP:20261208T222516Z
 DTSTART:20261207T231500Z
 DTEND:20261208T051500Z
 SUMMARY:Charge the car
 DESCRIPTION:Cheapest 6 hours: 00:15–06:15.\nSaves 34.35 kr compared to st
  arting at 7 pm.\nSet charging to start at 00:15 in the car app.\nPrices in
+ clude grid tariff\, taxes and VAT (excluding your supplier’s markup).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-08-elektrus-elbil-en@skaljegtaendemaskinen
+DTSTAMP:20261208T222516Z
+DTSTART:20261208T233000Z
+DTEND:20261209T053000Z
+SUMMARY:Charge the car
+DESCRIPTION:Cheapest 6 hours: 00:30–06:30.\nSaves 28.15 kr compared to st
+ arting at 7 pm.\nSet charging to start at 00:30 in the car app.\nPrices in
  clude grid tariff\, taxes and VAT (excluding your supplier’s markup).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
