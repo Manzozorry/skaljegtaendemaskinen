@@ -110,10 +110,10 @@
    "opvasker": "2026-10-22"
   },
   "veksel": {
-   "opvasker": "2026-12-03",
-   "vask": "2026-12-03",
-   "tumbler": "2026-12-03",
-   "elbil": "2026-12-03"
+   "opvasker": "2026-12-07",
+   "vask": "2026-12-07",
+   "tumbler": "2026-12-07",
+   "elbil": "2026-12-07"
   },
   "ikast": {
    "opvasker": "2026-10-22"
@@ -131,10 +131,10 @@
    "elbil": "2026-12-07"
   },
   "kongerslev": {
-   "opvasker": "2026-11-28",
-   "vask": "2026-11-28",
-   "tumbler": "2026-11-28",
-   "elbil": "2026-11-28"
+   "opvasker": "2026-12-07",
+   "vask": "2026-12-07",
+   "tumbler": "2026-12-07",
+   "elbil": "2026-12-07"
   },
   "tarm": {
    "opvasker": "2026-12-06",
@@ -283,10 +283,10 @@
    "opvasker": 1.1326
   },
   "veksel": {
-   "opvasker": 33.5672,
-   "vask": 32.9825,
-   "tumbler": 62.8088,
-   "elbil": 661.3085
+   "opvasker": 34.8045,
+   "vask": 34.1759,
+   "tumbler": 65.0777,
+   "elbil": 684.9464
   },
   "ikast": {
    "opvasker": 1.1326
@@ -304,10 +304,10 @@
    "elbil": 372.0196
   },
   "kongerslev": {
-   "opvasker": 28.3667,
-   "vask": 27.7804,
-   "tumbler": 52.8889,
-   "elbil": 564.4573
+   "opvasker": 29.575,
+   "vask": 28.9437,
+   "tumbler": 55.103,
+   "elbil": 587.5174
   },
   "tarm": {
    "opvasker": 50.4743,
