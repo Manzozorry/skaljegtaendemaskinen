@@ -10,27 +10,14 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-12-07-elektrus-tumbler-da@skaljegtaendemaskinen
-DTSTAMP:20261208T223902Z
-DTSTART:20261208T021500Z
-DTEND:20261208T044500Z
+UID:2026-12-09-elektrus-tumbler-da@skaljegtaendemaskinen
+DTSTAMP:20261210T013114Z
+DTSTART:20261210T014500Z
+DTEND:20261210T041500Z
 SUMMARY:Start tørretumbleren
-DESCRIPTION:Billigste 2.5 timer: 03:15–05:45.\nDet sparer 2\,81 kr. i for
+DESCRIPTION:Billigste 2.5 timer: 02:45–05:15.\nDet sparer 1\,59 kr. i for
  hold til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til 
- at gå i gang kl. 03:15.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
-  elselskabets tillæg).
-URL:https://www.skaljegtaendemaskinen.fun/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-elektrus-tumbler-da@skaljegtaendemaskinen
-DTSTAMP:20261208T223902Z
-DTSTART:20261209T020000Z
-DTEND:20261209T043000Z
-SUMMARY:Start tørretumbleren
-DESCRIPTION:Billigste 2.5 timer: 03:00–05:30.\nDet sparer 2\,59 kr. i for
- hold til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til 
- at gå i gang kl. 03:00.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
+ at gå i gang kl. 02:45.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
   elselskabets tillæg).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
