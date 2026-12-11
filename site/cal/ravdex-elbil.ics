@@ -10,12 +10,12 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-12-09-ravdex-elbil-da@skaljegtaendemaskinen
-DTSTAMP:20261210T014638Z
-DTSTART:20261209T231500Z
-DTEND:20261210T051500Z
+UID:2026-12-10-ravdex-elbil-da@skaljegtaendemaskinen
+DTSTAMP:20261211T042551Z
+DTSTART:20261210T231500Z
+DTEND:20261211T051500Z
 SUMMARY:Sæt elbilen til at lade
-DESCRIPTION:Billigste 6 timer: 00:15–06:15.\nDet sparer 19\,71 kr. i forh
+DESCRIPTION:Billigste 6 timer: 00:15–06:15.\nDet sparer 16\,78 kr. i forh
  old til at starte kl. 19.\nSæt ladestart til 00:15 i bilens app.\nPriser 
  inkl. nettarif\, afgifter og moms (ekskl. elselskabets tillæg).
 URL:https://www.skaljegtaendemaskinen.fun/
