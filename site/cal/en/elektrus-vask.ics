@@ -10,13 +10,13 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-12-10-elektrus-vask-en@skaljegtaendemaskinen
-DTSTAMP:20261211T044746Z
-DTSTART:20261211T024500Z
-DTEND:20261211T044500Z
+UID:2026-12-11-elektrus-vask-en@skaljegtaendemaskinen
+DTSTAMP:20261212T041327Z
+DTSTART:20261212T030000Z
+DTEND:20261212T050000Z
 SUMMARY:Start the washing machine
-DESCRIPTION:Cheapest 2 hours: 03:45–05:45.\nSaves 0.61 kr compared to sta
- rting at 7 pm.\nIf the machine has delay start\, set it to start at 03:45.
+DESCRIPTION:Cheapest 2 hours: 04:00–06:00.\nSaves 0.57 kr compared to sta
+ rting at 7 pm.\nIf the machine has delay start\, set it to start at 04:00.
  \nPrices include grid tariff\, taxes and VAT (excluding your supplier’s 
  markup).
 URL:https://www.skaljegtaendemaskinen.fun/

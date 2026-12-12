@@ -10,13 +10,13 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-12-10-konstant-elbil-da@skaljegtaendemaskinen
-DTSTAMP:20261211T044746Z
-DTSTART:20261210T233000Z
-DTEND:20261211T053000Z
+UID:2026-12-11-konstant-elbil-da@skaljegtaendemaskinen
+DTSTAMP:20261212T041327Z
+DTSTART:20261212T003000Z
+DTEND:20261212T063000Z
 SUMMARY:Sæt elbilen til at lade
-DESCRIPTION:Billigste 6 timer: 00:30–06:30.\nDet sparer 11\,71 kr. i forh
- old til at starte kl. 19.\nSæt ladestart til 00:30 i bilens app.\nPriser 
+DESCRIPTION:Billigste 6 timer: 01:30–07:30.\nDet sparer 15\,08 kr. i forh
+ old til at starte kl. 19.\nSæt ladestart til 01:30 i bilens app.\nPriser 
  inkl. nettarif\, afgifter og moms (ekskl. elselskabets tillæg).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT

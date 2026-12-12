@@ -10,14 +10,14 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-12-10-ravdex-tumbler-da@skaljegtaendemaskinen
-DTSTAMP:20261211T044746Z
-DTSTART:20261211T021500Z
-DTEND:20261211T044500Z
+UID:2026-12-11-ravdex-tumbler-da@skaljegtaendemaskinen
+DTSTAMP:20261212T041327Z
+DTSTART:20261212T023000Z
+DTEND:20261212T050000Z
 SUMMARY:Start tørretumbleren
-DESCRIPTION:Billigste 2.5 timer: 03:15–05:45.\nDet sparer 1\,62 kr. i for
+DESCRIPTION:Billigste 2.5 timer: 03:30–06:00.\nDet sparer 1\,73 kr. i for
  hold til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til 
- at gå i gang kl. 03:15.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
+ at gå i gang kl. 03:30.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
   elselskabets tillæg).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
