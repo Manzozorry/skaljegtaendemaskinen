@@ -10,14 +10,27 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-12-07-sunds-vask-da@skaljegtaendemaskinen
-DTSTAMP:20261208T004906Z
-DTSTART:20261208T001500Z
-DTEND:20261208T021500Z
+UID:2026-12-15-sunds-vask-da@skaljegtaendemaskinen
+DTSTAMP:20261216T201832Z
+DTSTART:20261216T021500Z
+DTEND:20261216T041500Z
 SUMMARY:Start vaskemaskinen
-DESCRIPTION:Billigste 2 timer: 01:15–03:15.\nDet sparer 1\,19 kr. i forho
+DESCRIPTION:Billigste 2 timer: 03:15–05:15.\nDet sparer 1\,03 kr. i forho
  ld til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til at
-  gå i gang kl. 01:15.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
+  gå i gang kl. 03:15.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
+ lselskabets tillæg).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-sunds-vask-da@skaljegtaendemaskinen
+DTSTAMP:20261216T201832Z
+DTSTART:20261216T231500Z
+DTEND:20261217T011500Z
+SUMMARY:Start vaskemaskinen
+DESCRIPTION:Billigste 2 timer: 00:15–02:15.\nDet sparer 0\,89 kr. i forho
+ ld til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til at
+  gå i gang kl. 00:15.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
  lselskabets tillæg).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
