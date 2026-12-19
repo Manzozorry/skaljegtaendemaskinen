@@ -10,26 +10,26 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-12-17-tarm-elbil-da@skaljegtaendemaskinen
-DTSTAMP:20261218T165649Z
-DTSTART:20261217T231500Z
-DTEND:20261218T051500Z
-SUMMARY:Sæt elbilen til at lade
-DESCRIPTION:Billigste 6 timer: 00:15–06:15.\nDet sparer 20\,84 kr. i forh
- old til at starte kl. 19.\nSæt ladestart til 00:15 i bilens app.\nPriser 
- inkl. nettarif\, afgifter og moms (ekskl. elselskabets tillæg).
-URL:https://www.skaljegtaendemaskinen.fun/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-tarm-elbil-da@skaljegtaendemaskinen
-DTSTAMP:20261218T165649Z
+DTSTAMP:20261219T155455Z
 DTSTART:20261218T230000Z
 DTEND:20261219T050000Z
 SUMMARY:Sæt elbilen til at lade
 DESCRIPTION:Billigste 6 timer: 00:00–06:00.\nDet sparer 21\,64 kr. i forh
  old til at starte kl. 19.\nSæt ladestart til 00:00 i bilens app.\nPriser 
  inkl. nettarif\, afgifter og moms (ekskl. elselskabets tillæg).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-tarm-elbil-da@skaljegtaendemaskinen
+DTSTAMP:20261219T155455Z
+DTSTART:20261219T230000Z
+DTEND:20261220T050000Z
+SUMMARY:Sæt elbilen til at lade
+DESCRIPTION:Billigste 6 timer: 00:00–06:00.\nDet sparer 9\,08 kr. i forho
+ ld til at starte kl. 19.\nSæt ladestart til 00:00 i bilens app.\nPriser i
+ nkl. nettarif\, afgifter og moms (ekskl. elselskabets tillæg).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
 END:VEVENT
