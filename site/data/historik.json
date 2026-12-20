@@ -56,10 +56,10 @@
    "elbil": "2026-12-20"
   },
   "dinel": {
-   "opvasker": "2026-11-02",
-   "vask": "2026-11-02",
-   "tumbler": "2026-11-02",
-   "elbil": "2026-11-02"
+   "opvasker": "2026-12-20",
+   "vask": "2026-12-20",
+   "tumbler": "2026-12-20",
+   "elbil": "2026-12-20"
   },
   "vores-elnet": {
    "opvasker": "2026-11-02",
@@ -80,10 +80,10 @@
    "elbil": "2026-12-20"
   },
   "nord-energi": {
-   "opvasker": "2026-11-02",
-   "vask": "2026-11-02",
-   "tumbler": "2026-11-02",
-   "elbil": "2026-11-02"
+   "opvasker": "2026-12-20",
+   "vask": "2026-12-20",
+   "tumbler": "2026-12-20",
+   "elbil": "2026-12-20"
   },
   "noe": {
    "opvasker": "2026-11-02",
@@ -101,10 +101,10 @@
    "elbil": "2026-12-20"
   },
   "elvaerk": {
-   "opvasker": "2026-12-07",
-   "vask": "2026-12-07",
-   "tumbler": "2026-12-07",
-   "elbil": "2026-12-07"
+   "opvasker": "2026-12-20",
+   "vask": "2026-12-20",
+   "tumbler": "2026-12-20",
+   "elbil": "2026-12-20"
   },
   "elinord": {
    "opvasker": "2026-10-22"
@@ -119,10 +119,10 @@
    "opvasker": "2026-10-22"
   },
   "hurup": {
-   "opvasker": "2026-12-07",
-   "vask": "2026-12-07",
-   "tumbler": "2026-12-07",
-   "elbil": "2026-12-07"
+   "opvasker": "2026-12-20",
+   "vask": "2026-12-20",
+   "tumbler": "2026-12-20",
+   "elbil": "2026-12-20"
   },
   "hammel": {
    "opvasker": "2026-12-07",
@@ -143,10 +143,10 @@
    "elbil": "2026-12-20"
   },
   "l-net": {
-   "opvasker": "2026-11-22",
-   "vask": "2026-11-22",
-   "tumbler": "2026-11-22",
-   "elbil": "2026-11-22"
+   "opvasker": "2026-12-20",
+   "vask": "2026-12-20",
+   "tumbler": "2026-12-20",
+   "elbil": "2026-12-20"
   },
   "midtfyns": {
    "opvasker": "2026-12-07",
@@ -229,10 +229,10 @@
    "elbil": 1120.0599
   },
   "dinel": {
-   "opvasker": 11.4573,
-   "vask": 11.1975,
-   "tumbler": 21.4391,
-   "elbil": 228.0435
+   "opvasker": 12.6985,
+   "vask": 12.42,
+   "tumbler": 23.7486,
+   "elbil": 252.6023
   },
   "vores-elnet": {
    "opvasker": 12.6609,
@@ -253,10 +253,10 @@
    "elbil": 1237.1005
   },
   "nord-energi": {
-   "opvasker": 12.362,
-   "vask": 12.1475,
-   "tumbler": 23.1587,
-   "elbil": 245.8915
+   "opvasker": 13.7592,
+   "vask": 13.5316,
+   "tumbler": 25.7627,
+   "elbil": 273.5904
   },
   "noe": {
    "opvasker": 11.0498,
@@ -274,10 +274,10 @@
    "elbil": 1409.9794
   },
   "elvaerk": {
-   "opvasker": 16.0989,
-   "vask": 15.9631,
-   "tumbler": 30.1808,
-   "elbil": 319.1507
+   "opvasker": 17.9128,
+   "vask": 17.7795,
+   "tumbler": 33.5721,
+   "elbil": 355.3353
   },
   "elinord": {
    "opvasker": 1.1326
@@ -292,10 +292,10 @@
    "opvasker": 1.1326
   },
   "hurup": {
-   "opvasker": 35.4271,
-   "vask": 35.5134,
-   "tumbler": 66.4769,
-   "elbil": 707.1195
+   "opvasker": 38.2079,
+   "vask": 38.3324,
+   "tumbler": 71.6944,
+   "elbil": 763.0003
   },
   "hammel": {
    "opvasker": 19.0822,
@@ -316,10 +316,10 @@
    "elbil": 1248.6115
   },
   "l-net": {
-   "opvasker": 16.6322,
-   "vask": 16.0495,
-   "tumbler": 30.9711,
-   "elbil": 331.3911
+   "opvasker": 17.6787,
+   "vask": 17.07,
+   "tumbler": 32.9128,
+   "elbil": 352.0695
   },
   "midtfyns": {
    "opvasker": 18.2633,
