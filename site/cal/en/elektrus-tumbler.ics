@@ -10,27 +10,27 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-12-22-elektrus-tumbler-en@skaljegtaendemaskinen
-DTSTAMP:20261223T181516Z
-DTSTART:20261223T021500Z
-DTEND:20261223T044500Z
-SUMMARY:Start the tumble dryer
-DESCRIPTION:Cheapest 2.5 hours: 03:15–05:45.\nSaves 1.25 kr compared to s
- tarting at 7 pm.\nIf the machine has delay start\, set it to start at 03:1
- 5.\nPrices include grid tariff\, taxes and VAT (excluding your supplier’
- s markup).
-URL:https://www.skaljegtaendemaskinen.fun/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-23-elektrus-tumbler-en@skaljegtaendemaskinen
-DTSTAMP:20261223T181516Z
+DTSTAMP:20261224T174646Z
 DTSTART:20261224T003000Z
 DTEND:20261224T030000Z
 SUMMARY:Start the tumble dryer
 DESCRIPTION:Cheapest 2.5 hours: 01:30–04:00.\nSaves 1.87 kr compared to s
  tarting at 7 pm.\nIf the machine has delay start\, set it to start at 01:3
  0.\nPrices include grid tariff\, taxes and VAT (excluding your supplier’
+ s markup).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-elektrus-tumbler-en@skaljegtaendemaskinen
+DTSTAMP:20261224T174646Z
+DTSTART:20261225T021500Z
+DTEND:20261225T044500Z
+SUMMARY:Start the tumble dryer
+DESCRIPTION:Cheapest 2.5 hours: 03:15–05:45.\nSaves 0.93 kr compared to s
+ tarting at 7 pm.\nIf the machine has delay start\, set it to start at 03:1
+ 5.\nPrices include grid tariff\, taxes and VAT (excluding your supplier’
  s markup).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
