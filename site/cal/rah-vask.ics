@@ -10,12 +10,12 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-12-23-rah-vask-da@skaljegtaendemaskinen
-DTSTAMP:20261224T174646Z
-DTSTART:20261224T023000Z
-DTEND:20261224T043000Z
+UID:2026-12-24-rah-vask-da@skaljegtaendemaskinen
+DTSTAMP:20261225T174810Z
+DTSTART:20261225T023000Z
+DTEND:20261225T043000Z
 SUMMARY:Start vaskemaskinen
-DESCRIPTION:Billigste 2 timer: 03:30–05:30.\nDet sparer 1\,14 kr. i forho
+DESCRIPTION:Billigste 2 timer: 03:30–05:30.\nDet sparer 0\,69 kr. i forho
  ld til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til at
   gå i gang kl. 03:30.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
  lselskabets tillæg).
@@ -23,14 +23,14 @@ URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-24-rah-vask-da@skaljegtaendemaskinen
-DTSTAMP:20261224T174646Z
-DTSTART:20261225T023000Z
-DTEND:20261225T043000Z
+UID:2026-12-25-rah-vask-da@skaljegtaendemaskinen
+DTSTAMP:20261225T174810Z
+DTSTART:20261226T133000Z
+DTEND:20261226T153000Z
 SUMMARY:Start vaskemaskinen
-DESCRIPTION:Billigste 2 timer: 03:30–05:30.\nDet sparer 0\,69 kr. i forho
+DESCRIPTION:Billigste 2 timer: 14:30–16:30.\nDet sparer 1\,17 kr. i forho
  ld til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til at
-  gå i gang kl. 03:30.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
+  gå i gang kl. 14:30.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
  lselskabets tillæg).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
