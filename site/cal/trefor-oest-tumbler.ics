@@ -10,27 +10,27 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-11-14-trefor-oest-tumbler-da@skaljegtaendemaskinen
-DTSTAMP:20261115T174343Z
-DTSTART:20261115T091500Z
-DTEND:20261115T114500Z
+UID:2026-12-25-trefor-oest-tumbler-da@skaljegtaendemaskinen
+DTSTAMP:20261226T165207Z
+DTSTART:20261226T130000Z
+DTEND:20261226T153000Z
 SUMMARY:Start tørretumbleren
-DESCRIPTION:Billigste 2.5 timer: 10:15–12:45.\nDet sparer 2\,07 kr. i for
+DESCRIPTION:Billigste 2.5 timer: 14:00–16:30.\nDet sparer 3\,02 kr. i for
  hold til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til 
- at gå i gang kl. 10:15.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
+ at gå i gang kl. 14:00.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
   elselskabets tillæg).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-15-trefor-oest-tumbler-da@skaljegtaendemaskinen
-DTSTAMP:20261115T174343Z
-DTSTART:20261116T013000Z
-DTEND:20261116T040000Z
+UID:2026-12-26-trefor-oest-tumbler-da@skaljegtaendemaskinen
+DTSTAMP:20261226T165207Z
+DTSTART:20261227T014500Z
+DTEND:20261227T041500Z
 SUMMARY:Start tørretumbleren
-DESCRIPTION:Billigste 2.5 timer: 02:30–05:00.\nDet sparer 1\,81 kr. i for
+DESCRIPTION:Billigste 2.5 timer: 02:45–05:15.\nDet sparer 2\,13 kr. i for
  hold til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til 
- at gå i gang kl. 02:30.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
+ at gå i gang kl. 02:45.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
   elselskabets tillæg).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT

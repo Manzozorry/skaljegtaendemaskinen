@@ -10,14 +10,27 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-12-07-kongerslev-tumbler-da@skaljegtaendemaskinen
-DTSTAMP:20261208T004906Z
-DTSTART:20261207T230000Z
-DTEND:20261208T013000Z
+UID:2026-12-25-kongerslev-tumbler-da@skaljegtaendemaskinen
+DTSTAMP:20261226T165207Z
+DTSTART:20261226T130000Z
+DTEND:20261226T153000Z
 SUMMARY:Start tørretumbleren
-DESCRIPTION:Billigste 2.5 timer: 00:00–02:30.\nDet sparer 2\,21 kr. i for
+DESCRIPTION:Billigste 2.5 timer: 14:00–16:30.\nDet sparer 2\,56 kr. i for
  hold til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til 
- at gå i gang kl. 00:00.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
+ at gå i gang kl. 14:00.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
+  elselskabets tillæg).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-kongerslev-tumbler-da@skaljegtaendemaskinen
+DTSTAMP:20261226T165207Z
+DTSTART:20261227T020000Z
+DTEND:20261227T043000Z
+SUMMARY:Start tørretumbleren
+DESCRIPTION:Billigste 2.5 timer: 03:00–05:30.\nDet sparer 1\,40 kr. i for
+ hold til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til 
+ at gå i gang kl. 03:00.\nPriser inkl. nettarif\, afgifter og moms (ekskl.
   elselskabets tillæg).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
