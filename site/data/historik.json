@@ -20,10 +20,10 @@
    "elbil": "2026-11-02"
   },
   "trefor-oest": {
-   "opvasker": "2026-12-26",
-   "vask": "2026-12-26",
-   "tumbler": "2026-12-26",
-   "elbil": "2026-12-26"
+   "opvasker": "2026-12-28",
+   "vask": "2026-12-28",
+   "tumbler": "2026-12-28",
+   "elbil": "2026-12-28"
   },
   "elektrus": {
    "opvasker": "2026-12-28",
@@ -44,10 +44,10 @@
    "elbil": "2026-11-02"
   },
   "trefor": {
-   "opvasker": "2026-12-26",
-   "vask": "2026-12-26",
-   "tumbler": "2026-12-26",
-   "elbil": "2026-12-26"
+   "opvasker": "2026-12-28",
+   "vask": "2026-12-28",
+   "tumbler": "2026-12-28",
+   "elbil": "2026-12-28"
   },
   "konstant": {
    "opvasker": "2026-12-28",
@@ -62,10 +62,10 @@
    "elbil": "2026-12-20"
   },
   "vores-elnet": {
-   "opvasker": "2026-12-24",
-   "vask": "2026-12-24",
-   "tumbler": "2026-12-24",
-   "elbil": "2026-12-24"
+   "opvasker": "2026-12-28",
+   "vask": "2026-12-28",
+   "tumbler": "2026-12-28",
+   "elbil": "2026-12-28"
   },
   "elnet-midt": {
    "opvasker": "2026-12-26",
@@ -86,10 +86,10 @@
    "elbil": "2026-12-20"
   },
   "noe": {
-   "opvasker": "2026-12-24",
-   "vask": "2026-12-24",
-   "tumbler": "2026-12-24",
-   "elbil": "2026-12-24"
+   "opvasker": "2026-12-28",
+   "vask": "2026-12-28",
+   "tumbler": "2026-12-28",
+   "elbil": "2026-12-28"
   },
   "flow": {
    "opvasker": "2026-10-22"
@@ -119,10 +119,10 @@
    "opvasker": "2026-10-22"
   },
   "hurup": {
-   "opvasker": "2026-12-24",
-   "vask": "2026-12-24",
-   "tumbler": "2026-12-24",
-   "elbil": "2026-12-24"
+   "opvasker": "2026-12-28",
+   "vask": "2026-12-28",
+   "tumbler": "2026-12-28",
+   "elbil": "2026-12-28"
   },
   "hammel": {
    "opvasker": "2026-12-07",
@@ -155,10 +155,10 @@
    "elbil": "2026-12-07"
   },
   "sunds": {
-   "opvasker": "2026-12-26",
-   "vask": "2026-12-26",
-   "tumbler": "2026-12-26",
-   "elbil": "2026-12-26"
+   "opvasker": "2026-12-28",
+   "vask": "2026-12-28",
+   "tumbler": "2026-12-28",
+   "elbil": "2026-12-28"
   },
   "aal": {
    "opvasker": "2026-10-22"
@@ -193,10 +193,10 @@
    "elbil": 314.8951
   },
   "trefor-oest": {
-   "opvasker": 22.5697,
-   "vask": 22.1021,
-   "tumbler": 42.09,
-   "elbil": 452.985
+   "opvasker": 25.2025,
+   "vask": 24.7331,
+   "tumbler": 47.0182,
+   "elbil": 507.9317
   },
   "elektrus": {
    "opvasker": 62.1482,
@@ -217,10 +217,10 @@
    "elbil": 268.8158
   },
   "trefor": {
-   "opvasker": 21.2952,
-   "vask": 20.15,
-   "tumbler": 39.2478,
-   "elbil": 440.418
+   "opvasker": 22.631,
+   "vask": 21.4341,
+   "tumbler": 41.7258,
+   "elbil": 469.1001
   },
   "konstant": {
    "opvasker": 63.0118,
@@ -235,10 +235,10 @@
    "elbil": 252.6023
   },
   "vores-elnet": {
-   "opvasker": 14.7789,
-   "vask": 14.4627,
-   "tumbler": 27.5817,
-   "elbil": 297.4166
+   "opvasker": 16.5735,
+   "vask": 16.2226,
+   "tumbler": 30.9263,
+   "elbil": 335.4425
   },
   "elnet-midt": {
    "opvasker": 25.2459,
@@ -259,10 +259,10 @@
    "elbil": 273.5904
   },
   "noe": {
-   "opvasker": 12.8901,
-   "vask": 12.4823,
-   "tumbler": 23.9941,
-   "elbil": 260.1142
+   "opvasker": 14.407,
+   "vask": 13.9542,
+   "tumbler": 26.8141,
+   "elbil": 292.4838
   },
   "flow": {
    "opvasker": 1.43
@@ -292,10 +292,10 @@
    "opvasker": 1.1326
   },
   "hurup": {
-   "opvasker": 41.6581,
-   "vask": 41.7155,
-   "tumbler": 78.0661,
-   "elbil": 835.6087
+   "opvasker": 44.7848,
+   "vask": 44.857,
+   "tumbler": 83.9269,
+   "elbil": 900.772
   },
   "hammel": {
    "opvasker": 19.0822,
@@ -328,10 +328,10 @@
    "elbil": 356.0509
   },
   "sunds": {
-   "opvasker": 35.0233,
-   "vask": 34.2027,
-   "tumbler": 65.1267,
-   "elbil": 705.2061
+   "opvasker": 37.0248,
+   "vask": 36.1772,
+   "tumbler": 68.8621,
+   "elbil": 747.4482
   },
   "aal": {
    "opvasker": 1.0891

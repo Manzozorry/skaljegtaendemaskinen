@@ -11,11 +11,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
 UID:2026-12-27-dk1-snit-opvasker-en@skaljegtaendemaskinen
-DTSTAMP:20261228T213034Z
+DTSTAMP:20261228T214241Z
 DTSTART:20261228T020000Z
 DTEND:20261228T050000Z
 SUMMARY:Turn on the dishwasher
-DESCRIPTION:Cheapest 3 hours: 03:00–06:00.\nSaves 0.83 kr compared to sta
+DESCRIPTION:Cheapest 3 hours: 03:00–06:00.\nSaves 0.95 kr compared to sta
  rting at 7 pm.\nIf the machine has delay start\, set it to start at 03:00.
  \nPrices include grid tariff\, taxes and VAT (excluding your supplier’s 
  markup).
@@ -24,11 +24,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-dk1-snit-opvasker-en@skaljegtaendemaskinen
-DTSTAMP:20261228T213034Z
+DTSTAMP:20261228T214241Z
 DTSTART:20261229T004500Z
 DTEND:20261229T034500Z
 SUMMARY:Turn on the dishwasher
-DESCRIPTION:Cheapest 3 hours: 01:45–04:45.\nSaves 0.83 kr compared to sta
+DESCRIPTION:Cheapest 3 hours: 01:45–04:45.\nSaves 0.96 kr compared to sta
  rting at 7 pm.\nIf the machine has delay start\, set it to start at 01:45.
  \nPrices include grid tariff\, taxes and VAT (excluding your supplier’s 
  markup).
