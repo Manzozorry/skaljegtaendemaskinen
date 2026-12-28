@@ -10,12 +10,12 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-12-26-tarm-opvasker-en@skaljegtaendemaskinen
-DTSTAMP:20261227T172342Z
-DTSTART:20261227T020000Z
-DTEND:20261227T050000Z
+UID:2026-12-27-tarm-opvasker-en@skaljegtaendemaskinen
+DTSTAMP:20261228T213034Z
+DTSTART:20261228T020000Z
+DTEND:20261228T050000Z
 SUMMARY:Turn on the dishwasher
-DESCRIPTION:Cheapest 3 hours: 03:00–06:00.\nSaves 0.61 kr compared to sta
+DESCRIPTION:Cheapest 3 hours: 03:00–06:00.\nSaves 0.82 kr compared to sta
  rting at 7 pm.\nIf the machine has delay start\, set it to start at 03:00.
  \nPrices include grid tariff\, taxes and VAT (excluding your supplier’s 
  markup).
@@ -23,13 +23,13 @@ URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-27-tarm-opvasker-en@skaljegtaendemaskinen
-DTSTAMP:20261227T172342Z
-DTSTART:20261228T020000Z
-DTEND:20261228T050000Z
+UID:2026-12-28-tarm-opvasker-en@skaljegtaendemaskinen
+DTSTAMP:20261228T213034Z
+DTSTART:20261229T004500Z
+DTEND:20261229T034500Z
 SUMMARY:Turn on the dishwasher
-DESCRIPTION:Cheapest 3 hours: 03:00–06:00.\nSaves 0.82 kr compared to sta
- rting at 7 pm.\nIf the machine has delay start\, set it to start at 03:00.
+DESCRIPTION:Cheapest 3 hours: 01:45–04:45.\nSaves 0.83 kr compared to sta
+ rting at 7 pm.\nIf the machine has delay start\, set it to start at 01:45.
  \nPrices include grid tariff\, taxes and VAT (excluding your supplier’s 
  markup).
 URL:https://www.skaljegtaendemaskinen.fun/
