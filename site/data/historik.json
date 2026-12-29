@@ -44,10 +44,10 @@
    "elbil": "2026-11-02"
   },
   "trefor": {
-   "opvasker": "2026-12-28",
-   "vask": "2026-12-28",
-   "tumbler": "2026-12-28",
-   "elbil": "2026-12-28"
+   "opvasker": "2026-12-29",
+   "vask": "2026-12-29",
+   "tumbler": "2026-12-29",
+   "elbil": "2026-12-29"
   },
   "konstant": {
    "opvasker": "2026-12-29",
@@ -68,10 +68,10 @@
    "elbil": "2026-12-28"
   },
   "elnet-midt": {
-   "opvasker": "2026-12-26",
-   "vask": "2026-12-26",
-   "tumbler": "2026-12-26",
-   "elbil": "2026-12-26"
+   "opvasker": "2026-12-29",
+   "vask": "2026-12-29",
+   "tumbler": "2026-12-29",
+   "elbil": "2026-12-29"
   },
   "rah": {
    "opvasker": "2026-12-29",
@@ -110,10 +110,10 @@
    "opvasker": "2026-10-22"
   },
   "veksel": {
-   "opvasker": "2026-12-26",
-   "vask": "2026-12-26",
-   "tumbler": "2026-12-26",
-   "elbil": "2026-12-26"
+   "opvasker": "2026-12-29",
+   "vask": "2026-12-29",
+   "tumbler": "2026-12-29",
+   "elbil": "2026-12-29"
   },
   "ikast": {
    "opvasker": "2026-10-22"
@@ -131,10 +131,10 @@
    "elbil": "2026-12-07"
   },
   "kongerslev": {
-   "opvasker": "2026-12-26",
-   "vask": "2026-12-26",
-   "tumbler": "2026-12-26",
-   "elbil": "2026-12-26"
+   "opvasker": "2026-12-29",
+   "vask": "2026-12-29",
+   "tumbler": "2026-12-29",
+   "elbil": "2026-12-29"
   },
   "tarm": {
    "opvasker": "2026-12-29",
@@ -149,10 +149,10 @@
    "elbil": "2026-12-20"
   },
   "midtfyns": {
-   "opvasker": "2026-12-07",
-   "vask": "2026-12-07",
-   "tumbler": "2026-12-07",
-   "elbil": "2026-12-07"
+   "opvasker": "2026-12-29",
+   "vask": "2026-12-29",
+   "tumbler": "2026-12-29",
+   "elbil": "2026-12-29"
   },
   "sunds": {
    "opvasker": "2026-12-28",
@@ -217,10 +217,10 @@
    "elbil": 268.8158
   },
   "trefor": {
-   "opvasker": 22.631,
-   "vask": 21.4341,
-   "tumbler": 41.7258,
-   "elbil": 469.1001
+   "opvasker": 23.2124,
+   "vask": 22.0159,
+   "tumbler": 42.8165,
+   "elbil": 480.6984
   },
   "konstant": {
    "opvasker": 63.6375,
@@ -241,10 +241,10 @@
    "elbil": 335.4425
   },
   "elnet-midt": {
-   "opvasker": 25.2459,
-   "vask": 24.5588,
-   "tumbler": 46.9419,
-   "elbil": 510.1378
+   "opvasker": 27.0588,
+   "vask": 26.3554,
+   "tumbler": 50.3152,
+   "elbil": 548.2766
   },
   "rah": {
    "opvasker": 70.5722,
@@ -283,10 +283,10 @@
    "opvasker": 1.1326
   },
   "veksel": {
-   "opvasker": 37.0539,
-   "vask": 36.2625,
-   "tumbler": 69.1368,
-   "elbil": 738.1734
+   "opvasker": 38.9702,
+   "vask": 38.1665,
+   "tumbler": 72.7055,
+   "elbil": 778.4186
   },
   "ikast": {
    "opvasker": 1.1326
@@ -304,10 +304,10 @@
    "elbil": 372.0196
   },
   "kongerslev": {
-   "opvasker": 31.776,
-   "vask": 30.9777,
-   "tumbler": 59.0686,
-   "elbil": 639.8845
+   "opvasker": 33.6343,
+   "vask": 32.8215,
+   "tumbler": 62.5276,
+   "elbil": 678.9471
   },
   "tarm": {
    "opvasker": 71.2461,
@@ -322,10 +322,10 @@
    "elbil": 352.0695
   },
   "midtfyns": {
-   "opvasker": 18.2633,
-   "vask": 17.8023,
-   "tumbler": 34.2354,
-   "elbil": 356.0509
+   "opvasker": 19.6826,
+   "vask": 19.1907,
+   "tumbler": 36.8651,
+   "elbil": 386.1711
   },
   "sunds": {
    "opvasker": 37.0248,
