@@ -11,12 +11,25 @@ REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
 UID:2026-12-30-elektrus-vask-en@skaljegtaendemaskinen
-DTSTAMP:20261230T232340Z
+DTSTAMP:20261231T184800Z
 DTSTART:20261231T014500Z
 DTEND:20261231T034500Z
 SUMMARY:Start the washing machine
 DESCRIPTION:Cheapest 2 hours: 02:45–04:45.\nSaves 0.71 kr compared to sta
  rting at 7 pm.\nIf the machine has delay start\, set it to start at 02:45.
+ \nPrices include grid tariff\, taxes and VAT (excluding your supplier’s 
+ markup).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-elektrus-vask-en@skaljegtaendemaskinen
+DTSTAMP:20261231T184800Z
+DTSTART:20270101T030000Z
+DTEND:20270101T050000Z
+SUMMARY:Start the washing machine
+DESCRIPTION:Cheapest 2 hours: 04:00–06:00.\nSaves 0.50 kr compared to sta
+ rting at 7 pm.\nIf the machine has delay start\, set it to start at 04:00.
  \nPrices include grid tariff\, taxes and VAT (excluding your supplier’s 
  markup).
 URL:https://www.skaljegtaendemaskinen.fun/
