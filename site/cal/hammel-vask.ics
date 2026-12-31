@@ -10,14 +10,27 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-12-07-hammel-vask-da@skaljegtaendemaskinen
-DTSTAMP:20261208T003219Z
-DTSTART:20261208T001500Z
-DTEND:20261208T021500Z
+UID:2026-12-30-hammel-vask-da@skaljegtaendemaskinen
+DTSTAMP:20261231T190439Z
+DTSTART:20261231T014500Z
+DTEND:20261231T034500Z
 SUMMARY:Start vaskemaskinen
-DESCRIPTION:Billigste 2 timer: 01:15–03:15.\nDet sparer 1\,02 kr. i forho
+DESCRIPTION:Billigste 2 timer: 02:45–04:45.\nDet sparer 0\,93 kr. i forho
  ld til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til at
-  gå i gang kl. 01:15.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
+  gå i gang kl. 02:45.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
+ lselskabets tillæg).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-hammel-vask-da@skaljegtaendemaskinen
+DTSTAMP:20261231T190439Z
+DTSTART:20270101T030000Z
+DTEND:20270101T050000Z
+SUMMARY:Start vaskemaskinen
+DESCRIPTION:Billigste 2 timer: 04:00–06:00.\nDet sparer 0\,55 kr. i forho
+ ld til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til at
+  gå i gang kl. 04:00.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
  lselskabets tillæg).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
