@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//skaljegtaendemaskinen//DA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tænd opvaskeren · Aal El-Net
+X-WR-CALDESC:Billigste tidspunkt hver aften og nat. skaljegtaendemaskinen.f
+ un
+X-WR-TIMEZONE:Europe/Copenhagen
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:2026-12-31-aal-opvasker-da@skaljegtaendemaskinen
+DTSTAMP:20270101T185235Z
+DTSTART:20270101T101500Z
+DTEND:20270101T131500Z
+SUMMARY:Tænd opvaskeren
+DESCRIPTION:Billigste 3 timer: 11:15–14:15.\nDet sparer 0\,24 kr. i forho
+ ld til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til at
+  gå i gang kl. 11:15.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
+ lselskabets tillæg).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-aal-opvasker-da@skaljegtaendemaskinen
+DTSTAMP:20270101T185235Z
+DTSTART:20270102T031500Z
+DTEND:20270102T061500Z
+SUMMARY:Tænd opvaskeren
+DESCRIPTION:Billigste 3 timer: 04:15–07:15.\nDet sparer 0\,22 kr. i forho
+ ld til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til at
+  gå i gang kl. 04:15.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
+ lselskabets tillæg).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

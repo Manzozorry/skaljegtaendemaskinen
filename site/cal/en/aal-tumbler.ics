@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//skaljegtaendemaskinen//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Start the tumble dryer · Aal El-Net
+X-WR-CALDESC:The cheapest time every evening and night. skaljegtaendemaskin
+ en.fun
+X-WR-TIMEZONE:Europe/Copenhagen
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:2026-12-31-aal-tumbler-en@skaljegtaendemaskinen
+DTSTAMP:20270101T185235Z
+DTSTART:20270101T110000Z
+DTEND:20270101T133000Z
+SUMMARY:Start the tumble dryer
+DESCRIPTION:Cheapest 2.5 hours: 12:00–14:30.\nSaves 0.43 kr compared to s
+ tarting at 7 pm.\nIf the machine has delay start\, set it to start at 12:0
+ 0.\nPrices include grid tariff\, taxes and VAT (excluding your supplier’
+ s markup).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-aal-tumbler-en@skaljegtaendemaskinen
+DTSTAMP:20270101T185235Z
+DTSTART:20270102T031500Z
+DTEND:20270102T054500Z
+SUMMARY:Start the tumble dryer
+DESCRIPTION:Cheapest 2.5 hours: 04:15–06:45.\nSaves 0.44 kr compared to s
+ tarting at 7 pm.\nIf the machine has delay start\, set it to start at 04:1
+ 5.\nPrices include grid tariff\, taxes and VAT (excluding your supplier’
+ s markup).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//skaljegtaendemaskinen//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Charge the car · Aal El-Net
+X-WR-CALDESC:The cheapest time every evening and night. skaljegtaendemaskin
+ en.fun
+X-WR-TIMEZONE:Europe/Copenhagen
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:2026-12-31-aal-elbil-en@skaljegtaendemaskinen
+DTSTAMP:20270101T185235Z
+DTSTART:20270101T073000Z
+DTEND:20270101T133000Z
+SUMMARY:Charge the car
+DESCRIPTION:Cheapest 6 hours: 08:30–14:30.\nSaves 6.12 kr compared to sta
+ rting at 7 pm.\nSet charging to start at 08:30 in the car app.\nPrices inc
+ lude grid tariff\, taxes and VAT (excluding your supplier’s markup).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-aal-elbil-en@skaljegtaendemaskinen
+DTSTAMP:20270101T185235Z
+DTSTART:20270101T233000Z
+DTEND:20270102T053000Z
+SUMMARY:Charge the car
+DESCRIPTION:Cheapest 6 hours: 00:30–06:30.\nSaves 3.28 kr compared to sta
+ rting at 7 pm.\nSet charging to start at 00:30 in the car app.\nPrices inc
+ lude grid tariff\, taxes and VAT (excluding your supplier’s markup).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

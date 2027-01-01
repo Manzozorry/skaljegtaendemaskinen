@@ -10,25 +10,25 @@ X-WR-TIMEZONE:Europe/Copenhagen
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:2026-12-30-ravdex-opvasker-da@skaljegtaendemaskinen
-DTSTAMP:20261231T190439Z
-DTSTART:20261231T014500Z
-DTEND:20261231T044500Z
+UID:2026-12-31-ravdex-opvasker-da@skaljegtaendemaskinen
+DTSTAMP:20270101T185235Z
+DTSTART:20270101T021500Z
+DTEND:20270101T051500Z
 SUMMARY:Tænd opvaskeren
-DESCRIPTION:Billigste 3 timer: 02:45–05:45.\nDet sparer 1\,12 kr. i forho
+DESCRIPTION:Billigste 3 timer: 03:15–06:15.\nDet sparer 0\,62 kr. i forho
  ld til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til at
-  gå i gang kl. 02:45.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
+  gå i gang kl. 03:15.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
  lselskabets tillæg).
 URL:https://www.skaljegtaendemaskinen.fun/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-ravdex-opvasker-da@skaljegtaendemaskinen
-DTSTAMP:20261231T190439Z
-DTSTART:20270101T021500Z
-DTEND:20270101T051500Z
+UID:2027-01-01-ravdex-opvasker-da@skaljegtaendemaskinen
+DTSTAMP:20270101T185235Z
+DTSTART:20270102T021500Z
+DTEND:20270102T051500Z
 SUMMARY:Tænd opvaskeren
-DESCRIPTION:Billigste 3 timer: 03:15–06:15.\nDet sparer 0\,62 kr. i forho
+DESCRIPTION:Billigste 3 timer: 03:15–06:15.\nDet sparer 0\,66 kr. i forho
  ld til at starte kl. 19.\nHar maskinen udskudt start\, så sæt den til at
   gå i gang kl. 03:15.\nPriser inkl. nettarif\, afgifter og moms (ekskl. e
  lselskabets tillæg).

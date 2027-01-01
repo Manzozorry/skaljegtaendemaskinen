@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//skaljegtaendemaskinen//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Turn on the dishwasher · Aal El-Net
+X-WR-CALDESC:The cheapest time every evening and night. skaljegtaendemaskin
+ en.fun
+X-WR-TIMEZONE:Europe/Copenhagen
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:2026-12-31-aal-opvasker-en@skaljegtaendemaskinen
+DTSTAMP:20270101T185235Z
+DTSTART:20270101T101500Z
+DTEND:20270101T131500Z
+SUMMARY:Turn on the dishwasher
+DESCRIPTION:Cheapest 3 hours: 11:15–14:15.\nSaves 0.24 kr compared to sta
+ rting at 7 pm.\nIf the machine has delay start\, set it to start at 11:15.
+ \nPrices include grid tariff\, taxes and VAT (excluding your supplier’s 
+ markup).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-aal-opvasker-en@skaljegtaendemaskinen
+DTSTAMP:20270101T185235Z
+DTSTART:20270102T031500Z
+DTEND:20270102T061500Z
+SUMMARY:Turn on the dishwasher
+DESCRIPTION:Cheapest 3 hours: 04:15–07:15.\nSaves 0.22 kr compared to sta
+ rting at 7 pm.\nIf the machine has delay start\, set it to start at 04:15.
+ \nPrices include grid tariff\, taxes and VAT (excluding your supplier’s 
+ markup).
+URL:https://www.skaljegtaendemaskinen.fun/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
