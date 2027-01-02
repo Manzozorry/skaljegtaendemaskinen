@@ -26,10 +26,10 @@
    "elbil": "2026-12-28"
   },
   "elektrus": {
-   "opvasker": "2027-01-01",
-   "vask": "2027-01-01",
-   "tumbler": "2027-01-01",
-   "elbil": "2027-01-01"
+   "opvasker": "2027-01-02",
+   "vask": "2027-01-02",
+   "tumbler": "2027-01-02",
+   "elbil": "2027-01-02"
   },
   "zeanet": {
    "opvasker": "2026-11-02",
@@ -50,10 +50,10 @@
    "elbil": "2026-12-29"
   },
   "konstant": {
-   "opvasker": "2027-01-01",
-   "vask": "2027-01-01",
-   "tumbler": "2027-01-01",
-   "elbil": "2027-01-01"
+   "opvasker": "2027-01-02",
+   "vask": "2027-01-02",
+   "tumbler": "2027-01-02",
+   "elbil": "2027-01-02"
   },
   "dinel": {
    "opvasker": "2026-12-20",
@@ -74,10 +74,10 @@
    "elbil": "2026-12-29"
   },
   "rah": {
-   "opvasker": "2027-01-01",
-   "vask": "2027-01-01",
-   "tumbler": "2027-01-01",
-   "elbil": "2027-01-01"
+   "opvasker": "2027-01-02",
+   "vask": "2027-01-02",
+   "tumbler": "2027-01-02",
+   "elbil": "2027-01-02"
   },
   "nord-energi": {
    "opvasker": "2026-12-20",
@@ -95,10 +95,10 @@
    "opvasker": "2026-10-22"
   },
   "ravdex": {
-   "opvasker": "2027-01-01",
-   "vask": "2027-01-01",
-   "tumbler": "2027-01-01",
-   "elbil": "2027-01-01"
+   "opvasker": "2027-01-02",
+   "vask": "2027-01-02",
+   "tumbler": "2027-01-02",
+   "elbil": "2027-01-02"
   },
   "elvaerk": {
    "opvasker": "2026-12-20",
@@ -137,10 +137,10 @@
    "elbil": "2026-12-29"
   },
   "tarm": {
-   "opvasker": "2027-01-01",
-   "vask": "2027-01-01",
-   "tumbler": "2027-01-01",
-   "elbil": "2027-01-01"
+   "opvasker": "2027-01-02",
+   "vask": "2027-01-02",
+   "tumbler": "2027-01-02",
+   "elbil": "2027-01-02"
   },
   "l-net": {
    "opvasker": "2026-12-20",
@@ -161,25 +161,25 @@
    "elbil": "2026-12-28"
   },
   "aal": {
-   "opvasker": "2027-01-01",
-   "vask": "2027-01-01",
-   "tumbler": "2027-01-01",
-   "elbil": "2027-01-01"
+   "opvasker": "2027-01-02",
+   "vask": "2027-01-02",
+   "tumbler": "2027-01-02",
+   "elbil": "2027-01-02"
   },
   "forsyning-elnet": {
    "opvasker": "2026-10-22"
   },
   "dk2-snit": {
-   "opvasker": "2027-01-01",
-   "vask": "2027-01-01",
-   "tumbler": "2027-01-01",
-   "elbil": "2027-01-01"
+   "opvasker": "2027-01-02",
+   "vask": "2027-01-02",
+   "tumbler": "2027-01-02",
+   "elbil": "2027-01-02"
   },
   "dk1-snit": {
-   "opvasker": "2027-01-01",
-   "vask": "2027-01-01",
-   "tumbler": "2027-01-01",
-   "elbil": "2027-01-01"
+   "opvasker": "2027-01-02",
+   "vask": "2027-01-02",
+   "tumbler": "2027-01-02",
+   "elbil": "2027-01-02"
   }
  },
  "sum": {
@@ -202,10 +202,10 @@
    "elbil": 507.9317
   },
   "elektrus": {
-   "opvasker": 64.5631,
-   "vask": 61.8674,
-   "tumbler": 119.7676,
-   "elbil": 1290.2457
+   "opvasker": 65.3496,
+   "vask": 62.6435,
+   "tumbler": 121.2293,
+   "elbil": 1306.2678
   },
   "zeanet": {
    "opvasker": 12.5915,
@@ -226,10 +226,10 @@
    "elbil": 480.6984
   },
   "konstant": {
-   "opvasker": 65.286,
-   "vask": 62.8422,
-   "tumbler": 121.2585,
-   "elbil": 1310.1063
+   "opvasker": 65.8716,
+   "vask": 63.4229,
+   "tumbler": 122.353,
+   "elbil": 1321.6046
   },
   "dinel": {
    "opvasker": 12.6985,
@@ -250,10 +250,10 @@
    "elbil": 548.2766
   },
   "rah": {
-   "opvasker": 72.5055,
-   "vask": 70.4158,
-   "tumbler": 134.9895,
-   "elbil": 1449.6473
+   "opvasker": 73.188,
+   "vask": 71.0969,
+   "tumbler": 136.2669,
+   "elbil": 1463.0739
   },
   "nord-energi": {
    "opvasker": 13.7592,
@@ -271,10 +271,10 @@
    "opvasker": 1.43
   },
   "ravdex": {
-   "opvasker": 82.9791,
-   "vask": 81.3931,
-   "tumbler": 154.8782,
-   "elbil": 1657.2791
+   "opvasker": 83.8475,
+   "vask": 82.2671,
+   "tumbler": 156.5069,
+   "elbil": 1674.4919
   },
   "elvaerk": {
    "opvasker": 17.9128,
@@ -313,10 +313,10 @@
    "elbil": 678.9471
   },
   "tarm": {
-   "opvasker": 73.2087,
-   "vask": 71.1522,
-   "tumbler": 136.3234,
-   "elbil": 1463.3709
+   "opvasker": 73.9013,
+   "vask": 71.8438,
+   "tumbler": 137.62,
+   "elbil": 1477.0019
   },
   "l-net": {
    "opvasker": 17.6787,
@@ -337,25 +337,25 @@
    "elbil": 747.4482
   },
   "aal": {
-   "opvasker": 1.5404,
-   "vask": 0.4612,
-   "tumbler": 0.8726,
-   "elbil": 9.3991
+   "opvasker": 1.9346,
+   "vask": 0.8434,
+   "tumbler": 1.6056,
+   "elbil": 17.1751
   },
   "forsyning-elnet": {
    "opvasker": 1.1326
   },
   "dk2-snit": {
-   "opvasker": 68.0065,
-   "vask": 65.4,
-   "tumbler": 126.2516,
-   "elbil": 1359.934
+   "opvasker": 68.793,
+   "vask": 66.1761,
+   "tumbler": 127.7133,
+   "elbil": 1375.9561
   },
   "dk1-snit": {
-   "opvasker": 75.1778,
-   "vask": 73.2101,
-   "tumbler": 140.0555,
-   "elbil": 1502.2513
+   "opvasker": 75.8225,
+   "vask": 73.852,
+   "tumbler": 141.2615,
+   "elbil": 1514.9254
   }
  }
 }
